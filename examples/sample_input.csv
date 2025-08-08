@@ -1,0 +1,2 @@
+customer_id,first_name,last_name,email,phone,age,account_balance,credit_score,total_purchases,last_purchase_amount,registration_date,is_premium
+CUST_001,John,Doe,john.doe@example.com,+1-555-0123,32,2500.75,750,5,299.99,2023-01-15,true 

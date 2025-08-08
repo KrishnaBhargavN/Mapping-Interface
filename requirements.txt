@@ -1,0 +1,37 @@
+# Core web framework
+flask
+flask-cors
+flask-restful
+
+# Task queue and caching
+celery
+redis
+
+# AI and ML
+langchain
+langchain-groq
+langgraph
+langsmith
+
+# Database and storage
+chromadb
+pydantic
+
+# Data processing
+pandas
+numpy
+openpyxl
+xlrd
+
+# Configuration and utilities
+python-dotenv
+uuid
+jsonschema
+
+# FastAPI (keep for compatibility)
+fastapi
+uvicorn
+
+# Additional utilities
+requests
+python-multipart

@@ -1,0 +1,65 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor configs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Env files
+.env
+.env.local
+.env.*.local
+env_example.txt
+
+# Coverage reports
+coverage/
+*.lcov
+
+# React specific
+*.tgz
+.cache/
+.next/
+out/
+public/static/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+venv.ipynb
+
+# Database
+chroma_db/
+*.sqlite3
+
+# Archives and Installers
+Redis-x64-3.0.504.zip
+Redis/
+
+# Mis
